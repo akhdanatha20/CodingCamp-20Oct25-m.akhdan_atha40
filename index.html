@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Akhdan</title>
+
+    <!-- CSS External File -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <!-- Header Content -->
+    <header class="main-header p-[8px]">
+    <!-- Logo on the left -->
+    <div class="logo-container">
+        <img src="joker icon.jpg" alt="Akhdan logo" class="main-logo">
+    </div>
+
+    <!-- Navigation Menu -->
+    <nav class="navbar flex gap-1">
+        <a class="border rounded p-2" href="#home-section">Home</a>
+        <a class="border rounded p-2" href="#profile-section">My Profile</a>
+        <a class="border rounded p-2" href="#portfolio-section">Portfolio</a>
+        <a class="border rounded p-2" href="#message-section">Message Me</a>
+    </nav>
+</header>
+
+    <hr />
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home -->
+        <section id="home-section" class="hero-section">
+            <div class="hero-wrapper">
+               <img src="Akhdan di Rektorat Udayana.jpg" alt="Akhdan at Udayana" class="hero-image">
+                <div class="hero-overlay">
+                    <h1 class="hero-title"><span id="greet-name"></span>Welcome to My Portfolio</h1>
+                </div>
+            
+        </section>
+
+        <hr />
+
+        <!-- Our Profile -->
+        <section id="profile-section" class="profile-section p-4 min-h-[500px]">
+            <h2 class="text-2xl font-bold mb-4">My Profile</h2>
+            <p class="text-lg">Here are the details about my background, skills, and experiences:</p>
+            <br>
+            <p class="font-bold">Background</p>
+            <p> My name is Muhammad Akhdan Athallah, born and raised in Jakarta, December 20th, 2006. I am currently studying at Universitas Udayana, majoring Electrical Engineering.</p>
+            <br>
+            <p class="font-bold">Skills</p>
+            <ul>
+                <li>Bilingual: English and Indonesian</li>
+                <li>Teamwork</li>
+                <li>Critical thinking</li>
+            </ul>
+            <br>
+            <h2 class="font-bold">Experiences</h2>
+            <ul>
+                <li>Participated in the National Science Olympiad (OSN) in chemistry at the high school level.</li>
+                <li>Have experience in food and beverage (F&B) business operations, where I was responsible for business reports.</li>
+                <li>Participated in social service at a special needs school in SLB 01 Jakarta.</li>
+            </ul>
+        </section>
+
+        <hr />
+
+        <!-- Portfolio -->
+        <section id="portfolio-section" class="portfolio-section p-4 min-h-[500px]">
+            <h2 class="text-2xl font-bold mb-4">Portfolio</h2>
+            <p class="text-lg">Showcase of my projects and accomplishments.</p>
+            <br>
+            <img src="Satelit.jpg">
+            <p class="text-lg"> F&B Business Operation.</p>
+            <br>
+            <img src="SLB 01.jpg">
+            <p class="text-lg"> Social service at SLB 01 Jakarta.</p>
+
+        </section>
+
+        <hr />
+
+        <!-- Message Us -->
+        <section id="message-section" class="message-section p-4 min-h-[500px]">
+            <h2 class="text-2xl font-bold mb-4">Message Me</h2>
+            <p class="text-lg">Feel free to reach out for collaborations or inquiries.</p>
+
+            <form>
+                <label for="name" class="block mb-2">Name:</label>
+                <input type="text" id="name-input" name="name" class="border p-2 mb-4 w-full" required>
+
+                <label for="email" class="block mb-2">Email:</label>
+                <input type="email" id="email-input" name="email" class="border p-2 mb-4 w-full" required>
+
+                <label for="message" class="block mb-2">Message:</label>
+                <textarea id="message-input" name="message" class="border p-2 mb-4 w-full" rows="4" required></textarea>
+            </form>
+
+            <button onclick="validateForm();" class="bg-blue-500 text-white p-2 rounded">Send Message</button>
+        </section>
+    </main>
+
+    <!-- Footer Content -->
+    <footer>
+        <div class="footer-content p-4 text-center">
+            <p class="text-sm">&copy; 2025 Akhdan's Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Javascript External File -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
